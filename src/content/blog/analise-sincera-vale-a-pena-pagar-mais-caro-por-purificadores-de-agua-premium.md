@@ -2,7 +2,7 @@
 title: "Análise sincera: vale a pena pagar mais caro por purificadores de água premium?"
 description: "Análise sincera: vale a pena pagar mais caro por purificadores de água premium?"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-sincera-vale-a-pena-pagar-mais-caro-por-purificadores-de-agua-premium.jpg"
+heroImage: "https://images.pexels.com/photos/16100124/pexels-photo-16100124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "premium"

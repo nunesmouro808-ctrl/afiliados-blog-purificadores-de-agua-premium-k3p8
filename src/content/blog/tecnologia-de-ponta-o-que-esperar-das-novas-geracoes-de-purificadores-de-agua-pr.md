@@ -2,7 +2,7 @@
 title: "Tecnologia de ponta: o que esperar das novas gerações de purificadores de água premium"
 description: "Tecnologia de ponta: o que esperar das novas gerações de purificadores de água premium"
 pubDate: "2026-12-26"
-heroImage: "/images/tecnologia-de-ponta-o-que-esperar-das-novas-geracoes-de-purificadores-de-agua-pr.jpg"
+heroImage: "https://images.pexels.com/photos/4107301/pexels-photo-4107301.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tecnologia"
   - "ponta"

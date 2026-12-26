@@ -2,7 +2,7 @@
 title: "Batalha de especificações: qual marca lidera o segmento de purificadores de água premium?"
 description: "Batalha de especificações: qual marca lidera o segmento de purificadores de água premium?"
 pubDate: "2026-12-26"
-heroImage: "/images/batalha-de-especificacoes-qual-marca-lidera-o-segmento-de-purificadores-de-agua-.jpg"
+heroImage: "https://images.pexels.com/photos/13898825/pexels-photo-13898825.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "purificaçao de agua"

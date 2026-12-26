@@ -2,7 +2,7 @@
 title: "Comparativo exclusivo: testamos os melhores purificadores de água premium da atualidade"
 description: "Descubra os melhores purificadores de água premium do mercado e faça uma escolha informada para sua família. Nossa análise detalhada ajuda você a encontrar o modelo ideal."
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-exclusivo-testamos-os-melhores-purificadores-de-agua-premium-da-atua.jpg"
+heroImage: "https://images.pexels.com/photos/5806812/pexels-photo-5806812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "brita-maxtra+"

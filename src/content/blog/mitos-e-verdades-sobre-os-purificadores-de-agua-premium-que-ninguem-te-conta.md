@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre os purificadores de água premium que ninguém te conta"
 description: "Mitos e verdades sobre os purificadores de água premium que ninguém te conta"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-os-purificadores-de-agua-premium-que-ninguem-te-conta.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água premium"
   - "filtragem domiciliar"

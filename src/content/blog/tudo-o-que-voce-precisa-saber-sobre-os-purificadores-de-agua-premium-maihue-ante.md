@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber sobre os purificadores de água premium maihue antes de comprar"
 description: "Descubra os melhores purificadores de água premium da marca Maihue. Conheça suas vantagens e desvantagens para tomar a decisão certa sobre qual modelo comprar."
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-os-purificadores-de-agua-premium-maihue-ante.jpg"
+heroImage: "https://images.pexels.com/photos/7402626/pexels-photo-7402626.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium-maihue"
   - "filtragem-dagua-avancada"

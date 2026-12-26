@@ -2,7 +2,7 @@
 title: "Alternativas de alto luxo: o que torna os purificadores de água premium indispensáveis hoje"
 description: "Alternativas de alto luxo: o que torna os purificadores de água premium indispensáveis hoje"
 pubDate: "2026-12-26"
-heroImage: "/images/alternativas-de-alto-luxo-o-que-torna-os-purificadores-de-agua-premium-indispens.jpg"
+heroImage: "https://images.pexels.com/photos/36364966/pexels-photo-36364966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "qualidade da agua"

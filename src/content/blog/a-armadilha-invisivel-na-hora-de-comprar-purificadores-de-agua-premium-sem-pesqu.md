@@ -2,7 +2,7 @@
 title: "A armadilha invisível na hora de comprar purificadores de água premium sem pesquisa prévia"
 description: "Evite cair na armadilha da escolha equivocada ao comprar purificadores de água premium. Descubra os critérios essenciais e erros comuns a evitar para garantir o melhor investimento."
 pubDate: "2026-12-26"
-heroImage: "/images/a-armadilha-invisivel-na-hora-de-comprar-purificadores-de-agua-premium-sem-pesqu.jpg"
+heroImage: "https://images.pexels.com/photos/4107301/pexels-photo-4107301.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua premium"
   - "escolha de produtos"

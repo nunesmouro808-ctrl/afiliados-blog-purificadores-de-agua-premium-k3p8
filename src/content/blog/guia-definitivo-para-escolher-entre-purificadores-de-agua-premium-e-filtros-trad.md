@@ -2,7 +2,7 @@
 title: "Guia definitivo para escolher entre purificadores de água premium e filtros tradicionais"
 description: "Guia definitivo para escolher entre purificadores de água premium e filtros tradicionais"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-para-escolher-entre-purificadores-de-agua-premium-e-filtros-trad.jpg"
+heroImage: "https://images.pexels.com/photos/4612595/pexels-photo-4612595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "filtros-tradicionais"

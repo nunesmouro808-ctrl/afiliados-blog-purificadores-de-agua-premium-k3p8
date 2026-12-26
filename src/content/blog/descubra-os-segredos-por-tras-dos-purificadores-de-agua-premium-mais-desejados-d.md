@@ -2,7 +2,7 @@
 title: "Descubra os segredos por trás dos purificadores de água premium mais desejados do mercado"
 description: "Descubra os segredos por trás dos purificadores de água premium mais desejados do mercado"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-os-segredos-por-tras-dos-purificadores-de-agua-premium-mais-desejados-d.jpg"
+heroImage: "https://images.pexels.com/photos/6853448/pexels-photo-6853448.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água premium"
   - "comparativo marcas purificadores água"

@@ -2,7 +2,7 @@
 title: "Design e sofisticação: como os purificadores de água premium elevam o nível da sua cozinha"
 description: "Design e sofisticação: como os purificadores de água premium elevam o nível da sua cozinha"
 pubDate: "2026-12-26"
-heroImage: "/images/design-e-sofisticacao-como-os-purificadores-de-agua-premium-elevam-o-nivel-da-su.jpg"
+heroImage: "https://images.pexels.com/photos/4107301/pexels-photo-4107301.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua-premium"
   - "design-de-cozinha-moderno"

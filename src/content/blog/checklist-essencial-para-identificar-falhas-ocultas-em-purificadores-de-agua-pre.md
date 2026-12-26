@@ -2,7 +2,7 @@
 title: "Checklist essencial para identificar falhas ocultas em purificadores de água premium"
 description: "Checklist essencial para identificar falhas ocultas em purificadores de água premium"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-essencial-para-identificar-falhas-ocultas-em-purificadores-de-agua-pre.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "filtragemágua"

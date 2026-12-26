@@ -2,7 +2,7 @@
 title: "Passo a passo para a manutenção correta de purificadores de água premium e maior durabilidade"
 description: "Passo a passo para a manutenção correta de purificadores de água premium e maior durabilidade"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-para-a-manutencao-correta-de-purificadores-de-agua-premium-e-maior.jpg"
+heroImage: "https://images.pexels.com/photos/30601271/pexels-photo-30601271.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua premium"
   - "manutencao de purificadores"

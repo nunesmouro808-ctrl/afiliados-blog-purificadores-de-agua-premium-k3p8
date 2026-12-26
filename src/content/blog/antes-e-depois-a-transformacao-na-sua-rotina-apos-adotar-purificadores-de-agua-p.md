@@ -2,7 +2,7 @@
 title: "Antes e depois: a transformação na sua rotina após adotar purificadores de água premium"
 description: "Antes e depois: a transformação na sua rotina após adotar purificadores de água premium"
 pubDate: "2026-12-26"
-heroImage: "/images/antes-e-depois-a-transformacao-na-sua-rotina-apos-adotar-purificadores-de-agua-p.jpg"
+heroImage: "https://images.pexels.com/photos/39174947/pexels-photo-39174947.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água premium"
   - "Aquaphor Platinum"

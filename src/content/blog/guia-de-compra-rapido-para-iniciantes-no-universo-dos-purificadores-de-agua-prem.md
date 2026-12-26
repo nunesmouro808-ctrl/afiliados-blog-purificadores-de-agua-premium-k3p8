@@ -2,7 +2,7 @@
 title: "Guia de compra rápido para iniciantes no universo dos purificadores de água premium"
 description: "Guia de compra rápido para iniciantes no universo dos purificadores de água premium"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-compra-rapido-para-iniciantes-no-universo-dos-purificadores-de-agua-prem.jpg"
+heroImage: "https://images.pexels.com/photos/13723906/pexels-photo-13723906.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua premium"
   - "iniciantes em purificadores"

@@ -2,7 +2,7 @@
 title: "Avaliação técnica: o que realmente diferencia os purificadores de água premium das versões comuns"
 description: "Avaliação técnica: o que realmente diferencia os purificadores de água premium das versões comuns"
 pubDate: "2026-12-26"
-heroImage: "/images/avaliacao-tecnica-o-que-realmente-diferencia-os-purificadores-de-agua-premium-da.jpg"
+heroImage: "https://images.pexels.com/photos/35627363/pexels-photo-35627363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua-premium"
   - "qualidade-da-agua"

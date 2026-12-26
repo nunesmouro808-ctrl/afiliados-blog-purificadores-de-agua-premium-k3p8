@@ -2,7 +2,7 @@
 title: "Por dentro dos purificadores de água premium maihue fotos e detalhes que impressionam"
 description: "Por dentro dos purificadores de água premium maihue fotos e detalhes que impressionam"
 pubDate: "2026-12-26"
-heroImage: "/images/por-dentro-dos-purificadores-de-agua-premium-maihue-fotos-e-detalhes-que-impress.jpg"
+heroImage: "https://images.pexels.com/photos/12513494/pexels-photo-12513494.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dentro"
   - "purificadores"

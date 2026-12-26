@@ -2,7 +2,7 @@
 title: "Como funcionam os purificadores de água premium e qual o impacto real na sua qualidade de vida"
 description: "Como funcionam os purificadores de água premium e qual o impacto real na sua qualidade de vida"
 pubDate: "2026-12-26"
-heroImage: "/images/como-funcionam-os-purificadores-de-agua-premium-e-qual-o-impacto-real-na-sua-qua.jpg"
+heroImage: "https://images.pexels.com/photos/2130097/pexels-photo-2130097.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador agua premium"
   - "brita"

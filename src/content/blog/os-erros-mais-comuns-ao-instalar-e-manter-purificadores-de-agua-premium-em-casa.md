@@ -2,7 +2,7 @@
 title: "Os erros mais comuns ao instalar e manter purificadores de água premium em casa"
 description: "Os erros mais comuns ao instalar e manter purificadores de água premium em casa"
 pubDate: "2026-12-26"
-heroImage: "/images/os-erros-mais-comuns-ao-instalar-e-manter-purificadores-de-agua-premium-em-casa.jpg"
+heroImage: "https://images.pexels.com/photos/5712211/pexels-photo-5712211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "instalação de filtros"

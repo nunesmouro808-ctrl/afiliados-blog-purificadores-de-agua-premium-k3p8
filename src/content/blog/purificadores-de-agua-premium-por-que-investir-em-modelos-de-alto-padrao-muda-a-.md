@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium: por que investir em modelos de alto padrão muda a sua saúde"
 description: "Purificadores de Água Premium: por que investir em modelos de alto padrão muda a sua saúde"
 pubDate: "2026-12-26"
-heroImage: "/images/purificadores-de-agua-premium-por-que-investir-em-modelos-de-alto-padrao-muda-a-.jpg"
+heroImage: "https://images.pexels.com/photos/34823937/pexels-photo-34823937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "saude-e-alimentacao"
