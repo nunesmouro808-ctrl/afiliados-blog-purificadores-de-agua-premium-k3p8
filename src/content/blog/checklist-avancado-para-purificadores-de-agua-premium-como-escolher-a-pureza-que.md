@@ -2,7 +2,7 @@
 title: "Checklist avançado para Purificadores de Água Premium como escolher a pureza que sua família merece"
 description: "Checklist avançado para Purificadores de Água Premium como escolher a pureza que sua família merece"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-avancado-para-purificadores-de-agua-premium-como-escolher-a-pureza-que.jpg"
+heroImage: "https://images.pexels.com/photos/6032821/pexels-photo-6032821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "águapremium"

@@ -2,7 +2,7 @@
 title: "Análise sincera: Purificadores de Água Premium como escolher o modelo que realmente entrega o que promete"
 description: "Análise sincera: Purificadores de Água Premium como escolher o modelo que realmente entrega o que promete"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-sincera-purificadores-de-agua-premium-como-escolher-o-modelo-que-realmen.jpg"
+heroImage: "https://images.pexels.com/photos/7479676/pexels-photo-7479676.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua"
   - "agua-pura"

@@ -2,7 +2,7 @@
 title: "Por que a maioria erra em Purificadores de Água Premium como escolher e como fazer diferente"
 description: "Por que a maioria erra em Purificadores de Água Premium como escolher e como fazer diferente"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-a-maioria-erra-em-purificadores-de-agua-premium-como-escolher-e-como-faz.jpg"
+heroImage: "https://images.pexels.com/photos/6914563/pexels-photo-6914563.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua-premium"
   - "eficiencia-da-filtragem"

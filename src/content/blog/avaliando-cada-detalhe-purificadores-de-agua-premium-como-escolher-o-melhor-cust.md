@@ -2,7 +2,7 @@
 title: "Avaliando cada detalhe: Purificadores de Água Premium como escolher o melhor custo-benefício de alto padrão"
 description: "Avaliando cada detalhe: Purificadores de Água Premium como escolher o melhor custo-benefício de alto padrão"
 pubDate: "2026-12-26"
-heroImage: "/images/avaliando-cada-detalhe-purificadores-de-agua-premium-como-escolher-o-melhor-cust.jpg"
+heroImage: "https://images.pexels.com/photos/7653312/pexels-photo-7653312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "custo-beneficio-alto-padrao"

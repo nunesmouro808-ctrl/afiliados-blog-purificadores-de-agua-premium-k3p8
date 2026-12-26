@@ -2,7 +2,7 @@
 title: "Cansado de dúvidas? Purificadores de Água Premium como escolher com base em critérios de especialistas"
 description: "Cansado de dúvidas? Purificadores de Água Premium como escolher com base em critérios de especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/cansado-de-duvidas-purificadores-de-agua-premium-como-escolher-com-base-em-crite.jpg"
+heroImage: "https://images.pexels.com/photos/35022311/pexels-photo-35022311.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "brastemp-w10"

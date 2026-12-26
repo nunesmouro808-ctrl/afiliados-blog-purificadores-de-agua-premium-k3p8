@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium como escolher: O guia definitivo para não errar no investimento"
 description: "Purificadores de Água Premium como escolher: O guia definitivo para não errar no investimento"
 pubDate: "2026-12-26"
-heroImage: "/images/purificadores-de-agua-premium-como-escolher-o-guia-definitivo-para-nao-errar-no-.jpg"
+heroImage: "https://images.pexels.com/photos/7653312/pexels-photo-7653312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "agua"

@@ -2,7 +2,7 @@
 title: "Guia prático: Purificadores de Água Premium como escolher o modelo que combina com seu estilo de vida"
 description: "Guia prático: Purificadores de Água Premium como escolher o modelo que combina com seu estilo de vida"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-pratico-purificadores-de-agua-premium-como-escolher-o-modelo-que-combina-co.jpg"
+heroImage: "https://images.pexels.com/photos/39010078/pexels-photo-39010078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "saúdefamiliar"

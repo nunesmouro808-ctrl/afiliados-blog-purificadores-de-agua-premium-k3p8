@@ -2,7 +2,7 @@
 title: "Descubra os segredos por trás dos Purificadores de Água Premium como escolher o modelo ideal para sua casa"
 description: "Descubra os segredos por trás dos Purificadores de Água Premium como escolher o modelo ideal para sua casa"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-os-segredos-por-tras-dos-purificadores-de-agua-premium-como-escolher-o-.jpg"
+heroImage: "https://images.pexels.com/photos/17624419/pexels-photo-17624419.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "saúdeclínica"

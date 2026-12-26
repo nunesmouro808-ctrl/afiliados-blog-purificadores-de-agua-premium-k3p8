@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: Purificadores de Água Premium como escolher entre as marcas mais desejadas"
 description: "Comparativo definitivo: Purificadores de Água Premium como escolher entre as marcas mais desejadas"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-definitivo-purificadores-de-agua-premium-como-escolher-entre-as-marc.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "comparativo-purificadores-dagua"

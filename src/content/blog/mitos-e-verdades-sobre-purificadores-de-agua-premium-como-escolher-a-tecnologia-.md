@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Purificadores de Água Premium como escolher a tecnologia de filtragem ideal"
 description: "Mitos e verdades sobre Purificadores de Água Premium como escolher a tecnologia de filtragem ideal"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-purificadores-de-agua-premium-como-escolher-a-tecnologia-.jpg"
+heroImage: "https://images.pexels.com/photos/6857798/pexels-photo-6857798.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água premium"
   - "tecnologia filtragem ideal"

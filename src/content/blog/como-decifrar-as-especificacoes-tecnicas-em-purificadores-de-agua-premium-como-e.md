@@ -2,7 +2,7 @@
 title: "Como decifrar as especificações técnicas em Purificadores de Água Premium como escolher sem dor de cabeça"
 description: "Como decifrar as especificações técnicas em Purificadores de Água Premium como escolher sem dor de cabeça"
 pubDate: "2026-12-26"
-heroImage: "/images/como-decifrar-as-especificacoes-tecnicas-em-purificadores-de-agua-premium-como-e.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "especificacoes-tecnicas"

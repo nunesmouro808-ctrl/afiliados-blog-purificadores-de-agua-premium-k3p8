@@ -2,7 +2,7 @@
 title: "Desvendando o mercado de luxo: Purificadores de Água Premium como escolher o topo de linha"
 description: "Desvendando o mercado de luxo: Purificadores de Água Premium como escolher o topo de linha"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-o-mercado-de-luxo-purificadores-de-agua-premium-como-escolher-o-topo.jpg"
+heroImage: "https://images.pexels.com/photos/5710505/pexels-photo-5710505.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificadores Premium"
   - "Água Limpa"

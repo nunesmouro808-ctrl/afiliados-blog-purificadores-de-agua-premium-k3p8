@@ -2,7 +2,7 @@
 title: "Tudo o que os vendedores não te contam sobre Purificadores de Água Premium como escolher"
 description: "Descubra os segredos por trás dos purificadores de água premium e aprenda a escolher o melhor modelo para sua necessidade sem cair em armadilhas comuns."
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-os-vendedores-nao-te-contam-sobre-purificadores-de-agua-premium-como-.jpg"
+heroImage: "https://images.pexels.com/photos/9772647/pexels-photo-9772647.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador água"
   - "filtragem água"
