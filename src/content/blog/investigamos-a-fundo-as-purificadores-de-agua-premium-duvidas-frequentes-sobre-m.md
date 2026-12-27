@@ -2,7 +2,7 @@
 title: "Investigamos a fundo as Purificadores de Água Premium dúvidas frequentes sobre manutenção e refis"
 description: "Investigamos a fundo as Purificadores de Água Premium dúvidas frequentes sobre manutenção e refis"
 pubDate: "2026-12-27"
-heroImage: "/images/investigamos-a-fundo-as-purificadores-de-agua-premium-duvidas-frequentes-sobre-m.jpg"
+heroImage: "https://images.pexels.com/photos/35627363/pexels-photo-35627363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium-refis-manutencao"
 ---

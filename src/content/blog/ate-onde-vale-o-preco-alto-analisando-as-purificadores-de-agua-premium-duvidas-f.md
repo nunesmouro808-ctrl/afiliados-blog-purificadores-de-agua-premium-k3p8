@@ -2,7 +2,7 @@
 title: "Até onde vale o preço alto? Analisando as Purificadores de Água Premium dúvidas frequentes de custo-benefício"
 description: "Até onde vale o preço alto? Analisando as Purificadores de Água Premium dúvidas frequentes de custo-benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/ate-onde-vale-o-preco-alto-analisando-as-purificadores-de-agua-premium-duvidas-f.jpg"
+heroImage: "https://images.pexels.com/photos/31544499/pexels-photo-31544499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadoras de agua"
   - "custo beneficio"

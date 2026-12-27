@@ -2,7 +2,7 @@
 title: "Manual de sobrevivência: As Purificadores de Água Premium dúvidas frequentes que evitam arrependimentos"
 description: "Manual de sobrevivência: As Purificadores de Água Premium dúvidas frequentes que evitam arrependimentos"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-de-sobrevivencia-as-purificadores-de-agua-premium-duvidas-frequentes-que-.jpg"
+heroImage: "https://images.pexels.com/photos/28757280/pexels-photo-28757280.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "saúdefamiliar"

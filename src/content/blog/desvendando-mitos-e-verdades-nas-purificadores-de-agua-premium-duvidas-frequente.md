@@ -2,7 +2,7 @@
 title: "Desvendando mitos e verdades nas Purificadores de Água Premium dúvidas frequentes mais comuns"
 description: "Desvendando mitos e verdades nas Purificadores de Água Premium dúvidas frequentes mais comuns"
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-mitos-e-verdades-nas-purificadores-de-agua-premium-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/34469733/pexels-photo-34469733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores_de_agua_premium"
   - "beneficios_purificador_agua"

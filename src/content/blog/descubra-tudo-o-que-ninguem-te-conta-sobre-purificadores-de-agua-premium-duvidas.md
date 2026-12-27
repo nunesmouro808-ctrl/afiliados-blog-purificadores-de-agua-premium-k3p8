@@ -2,7 +2,7 @@
 title: "Descubra tudo o que ninguém te conta sobre Purificadores de Água Premium dúvidas frequentes e tecnologia"
 description: "Descubra tudo o que ninguém te conta sobre Purificadores de Água Premium dúvidas frequentes e tecnologia"
 pubDate: "2026-12-27"
-heroImage: "/images/descubra-tudo-o-que-ninguem-te-conta-sobre-purificadores-de-agua-premium-duvidas.jpg"
+heroImage: "https://images.pexels.com/photos/6700143/pexels-photo-6700143.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador agua premium"
   - "brita ro50f"

@@ -2,7 +2,7 @@
 title: "Desmistificando o luxo: Purificadores de Água Premium dúvidas frequentes esclarecidas sem enrolação"
 description: "Desmistificando o luxo: Purificadores de Água Premium dúvidas frequentes esclarecidas sem enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/desmistificando-o-luxo-purificadores-de-agua-premium-duvidas-frequentes-esclarec.jpg"
+heroImage: "https://images.pexels.com/photos/35425759/pexels-photo-35425759.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "luxo-em-purificadores"

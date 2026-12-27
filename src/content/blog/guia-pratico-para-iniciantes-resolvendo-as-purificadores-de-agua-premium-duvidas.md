@@ -2,7 +2,7 @@
 title: "Guia prático para iniciantes: Resolvendo as Purificadores de Água Premium dúvidas frequentes em 5 passos"
 description: "Guia prático para iniciantes: Resolvendo as Purificadores de Água Premium dúvidas frequentes em 5 passos"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-pratico-para-iniciantes-resolvendo-as-purificadores-de-agua-premium-duvidas.jpg"
+heroImage: "https://images.pexels.com/photos/33231556/pexels-photo-33231556.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "filtragem-dagua"

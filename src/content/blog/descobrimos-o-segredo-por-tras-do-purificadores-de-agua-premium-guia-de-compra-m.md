@@ -2,7 +2,7 @@
 title: "Descobrimos o segredo por trás do Purificadores de Água Premium guia de compra mais vendido"
 description: "Descobrimos o segredo por trás do Purificadores de Água Premium guia de compra mais vendido"
 pubDate: "2026-12-27"
-heroImage: "/images/descobrimos-o-segredo-por-tras-do-purificadores-de-agua-premium-guia-de-compra-m.jpg"
+heroImage: "https://images.pexels.com/photos/12621223/pexels-photo-12621223.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
 ---

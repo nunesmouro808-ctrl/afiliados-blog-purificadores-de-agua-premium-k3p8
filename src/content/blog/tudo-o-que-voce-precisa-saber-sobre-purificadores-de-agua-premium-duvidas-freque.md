@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber sobre Purificadores de Água Premium dúvidas frequentes antes de passar o cartão"
 description: "Tudo o que você precisa saber sobre Purificadores de Água Premium dúvidas frequentes antes de passar o cartão"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-purificadores-de-agua-premium-duvidas-freque.jpg"
+heroImage: "https://images.pexels.com/photos/5428835/pexels-photo-5428835.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "água filtrada"

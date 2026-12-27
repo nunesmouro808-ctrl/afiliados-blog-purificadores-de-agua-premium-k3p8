@@ -2,7 +2,7 @@
 title: "Segredos revelados: As Purificadores de Água Premium dúvidas frequentes que mudam a qualidade da sua água"
 description: "Segredos revelados: As Purificadores de Água Premium dúvidas frequentes que mudam a qualidade da sua água"
 pubDate: "2026-12-27"
-heroImage: "/images/segredos-revelados-as-purificadores-de-agua-premium-duvidas-frequentes-que-mudam.jpg"
+heroImage: "https://images.pexels.com/photos/4612595/pexels-photo-4612595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "qualidade da agua"

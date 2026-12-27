@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium guia de compra: O que os marqueteiros escondem de você"
 description: "Purificadores de Água Premium guia de compra: O que os marqueteiros escondem de você"
 pubDate: "2026-12-27"
-heroImage: "/images/purificadores-de-agua-premium-guia-de-compra-o-que-os-marqueteiros-escondem-de-v.jpg"
+heroImage: "https://images.pexels.com/photos/4975657/pexels-photo-4975657.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "comparativo-purificadores"

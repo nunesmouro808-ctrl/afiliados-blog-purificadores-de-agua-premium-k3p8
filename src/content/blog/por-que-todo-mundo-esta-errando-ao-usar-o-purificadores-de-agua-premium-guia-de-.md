@@ -2,7 +2,7 @@
 title: "Por que todo mundo está errando ao usar o Purificadores de Água Premium guia de compra definitivo"
 description: "Por que todo mundo está errando ao usar o Purificadores de Água Premium guia de compra definitivo"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-todo-mundo-esta-errando-ao-usar-o-purificadores-de-agua-premium-guia-de-.jpg"
+heroImage: "https://images.pexels.com/photos/7302928/pexels-photo-7302928.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "escolha-informada"

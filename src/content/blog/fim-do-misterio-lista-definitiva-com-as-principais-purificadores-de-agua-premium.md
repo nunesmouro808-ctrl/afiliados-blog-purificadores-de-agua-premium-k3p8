@@ -2,7 +2,7 @@
 title: "Fim do mistério: Lista definitiva com as principais Purificadores de Água Premium dúvidas frequentes respondidas"
 description: "Fim do mistério: Lista definitiva com as principais Purificadores de Água Premium dúvidas frequentes respondidas"
 pubDate: "2026-12-27"
-heroImage: "/images/fim-do-misterio-lista-definitiva-com-as-principais-purificadores-de-agua-premium.jpg"
+heroImage: "https://images.pexels.com/photos/5428834/pexels-photo-5428834.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "brastemp-bwp-260lw"

@@ -2,7 +2,7 @@
 title: "Análise técnica responde às Purificadores de Água Premium dúvidas frequentes que os lojistas escondem"
 description: "Análise técnica responde às Purificadores de Água Premium dúvidas frequentes que os lojistas escondem"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-tecnica-responde-as-purificadores-de-agua-premium-duvidas-frequentes-que.jpg"
+heroImage: "https://images.pexels.com/photos/31287022/pexels-photo-31287022.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "tecnica"

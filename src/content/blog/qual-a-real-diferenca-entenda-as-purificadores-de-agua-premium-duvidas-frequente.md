@@ -2,7 +2,7 @@
 title: "Qual a real diferença? Entenda as Purificadores de Água Premium dúvidas frequentes sobre filtragem avançada"
 description: "Qual a real diferença? Entenda as Purificadores de Água Premium dúvidas frequentes sobre filtragem avançada"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-a-real-diferenca-entenda-as-purificadores-de-agua-premium-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/5712211/pexels-photo-5712211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "filtragem avançada"
   - "purificadores de água"

@@ -2,7 +2,7 @@
 title: "Comparativo inteligente desvenda as principais Purificadores de Água Premium dúvidas frequentes do mercado"
 description: "Comparativo inteligente desvenda as principais Purificadores de Água Premium dúvidas frequentes do mercado"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-inteligente-desvenda-as-principais-purificadores-de-agua-premium-duv.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificadores de Água Premium"
   - "Comparação de Produtos"

@@ -2,7 +2,7 @@
 title: "Bate-papo técnico soluciona as Purificadores de Água Premium dúvidas frequentes sobre instalação e rede elétrica"
 description: "Bate-papo técnico soluciona as Purificadores de Água Premium dúvidas frequentes sobre instalação e rede elétrica"
 pubDate: "2026-12-27"
-heroImage: "/images/bate-papo-tecnico-soluciona-as-purificadores-de-agua-premium-duvidas-frequentes-.jpg"
+heroImage: "https://images.pexels.com/photos/36085816/pexels-photo-36085816.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "instalação-purificador"
