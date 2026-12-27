@@ -2,7 +2,7 @@
 title: "Testei a fundo: o que fazer quando Purificadores de Água Premium problemas e soluções viram uma dor de cabeça"
 description: "Testei a fundo: o que fazer quando Purificadores de Água Premium problemas e soluções viram uma dor de cabeça"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-a-fundo-o-que-fazer-quando-purificadores-de-agua-premium-problemas-e-solu.jpg"
+heroImage: "https://images.pexels.com/photos/8172860/pexels-photo-8172860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua-premium"
   - "resolucao-de-problemas"

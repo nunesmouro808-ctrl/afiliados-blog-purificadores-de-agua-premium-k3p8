@@ -2,7 +2,7 @@
 title: "Batalha de eficiência: onde residem os verdadeiros Purificadores de Água Premium problemas e soluções?"
 description: "Batalha de eficiência: onde residem os verdadeiros Purificadores de Água Premium problemas e soluções?"
 pubDate: "2026-12-27"
-heroImage: "/images/batalha-de-eficiencia-onde-residem-os-verdadeiros-purificadores-de-agua-premium-.jpg"
+heroImage: "https://images.pexels.com/photos/41302496/pexels-photo-41302496.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "saúde"

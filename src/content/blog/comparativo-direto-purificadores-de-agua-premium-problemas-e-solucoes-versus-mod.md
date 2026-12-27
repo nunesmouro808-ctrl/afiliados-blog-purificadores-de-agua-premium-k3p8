@@ -2,7 +2,7 @@
 title: "Comparativo direto: Purificadores de Água Premium problemas e soluções versus modelos tradicionais de entrada"
 description: "Comparativo direto: Purificadores de Água Premium problemas e soluções versus modelos tradicionais de entrada"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-direto-purificadores-de-agua-premium-problemas-e-solucoes-versus-mod.jpg"
+heroImage: "https://images.pexels.com/photos/4107301/pexels-photo-4107301.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador d'água"
   - "qualidade da água"

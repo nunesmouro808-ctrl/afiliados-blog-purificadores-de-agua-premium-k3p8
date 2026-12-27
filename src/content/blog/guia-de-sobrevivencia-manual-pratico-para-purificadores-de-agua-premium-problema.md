@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência: manual prático para Purificadores de Água Premium problemas e soluções no dia a dia"
 description: "Guia de sobrevivência: manual prático para Purificadores de Água Premium problemas e soluções no dia a dia"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-sobrevivencia-manual-pratico-para-purificadores-de-agua-premium-problema.jpg"
+heroImage: "https://images.pexels.com/photos/39010078/pexels-photo-39010078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "escolha do produto"

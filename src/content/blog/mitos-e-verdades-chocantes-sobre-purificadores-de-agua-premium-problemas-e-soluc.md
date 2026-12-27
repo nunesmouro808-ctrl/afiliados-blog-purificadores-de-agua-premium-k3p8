@@ -2,7 +2,7 @@
 title: "Mitos e verdades chocantes sobre Purificadores de Água Premium problemas e soluções revelados por especialistas"
 description: "Mitos e verdades chocantes sobre Purificadores de Água Premium problemas e soluções revelados por especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-chocantes-sobre-purificadores-de-agua-premium-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/6857798/pexels-photo-6857798.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "qualidade da água"

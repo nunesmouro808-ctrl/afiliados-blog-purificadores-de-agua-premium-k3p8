@@ -2,7 +2,7 @@
 title: "Antes de gastar uma fortuna: entenda tudo sobre Purificadores de Água Premium problemas e soluções"
 description: "Antes de gastar uma fortuna: entenda tudo sobre Purificadores de Água Premium problemas e soluções"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-de-gastar-uma-fortuna-entenda-tudo-sobre-purificadores-de-agua-premium-pro.jpg"
+heroImage: "https://images.pexels.com/photos/4308042/pexels-photo-4308042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "qualidade-da-água"

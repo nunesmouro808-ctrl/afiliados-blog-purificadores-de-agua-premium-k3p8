@@ -2,7 +2,7 @@
 title: "Radiografia completa de Purificadores de Água Premium problemas e soluções: defeitos ocultos e reparos fáceis"
 description: "Radiografia completa de Purificadores de Água Premium problemas e soluções: defeitos ocultos e reparos fáceis"
 pubDate: "2026-12-27"
-heroImage: "/images/radiografia-completa-de-purificadores-de-agua-premium-problemas-e-solucoes-defei.jpg"
+heroImage: "https://images.pexels.com/photos/41078795/pexels-photo-41078795.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "premiumwaterfilter"

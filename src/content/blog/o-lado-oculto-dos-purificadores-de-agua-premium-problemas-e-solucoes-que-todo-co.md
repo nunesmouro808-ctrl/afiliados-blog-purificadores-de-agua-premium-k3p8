@@ -2,7 +2,7 @@
 title: "O lado oculto dos Purificadores de Água Premium problemas e soluções que todo consumidor deveria saber"
 description: "O lado oculto dos Purificadores de Água Premium problemas e soluções que todo consumidor deveria saber"
 pubDate: "2026-12-27"
-heroImage: "/images/o-lado-oculto-dos-purificadores-de-agua-premium-problemas-e-solucoes-que-todo-co.jpg"
+heroImage: "https://images.pexels.com/photos/6238039/pexels-photo-6238039.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "manutencao-purificador"

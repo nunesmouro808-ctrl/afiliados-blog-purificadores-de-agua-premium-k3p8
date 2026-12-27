@@ -2,7 +2,7 @@
 title: "Checklist de emergência para Purificadores de Água Premium problemas e soluções: quando chamar a assistência?"
 description: "Checklist de emergência para Purificadores de Água Premium problemas e soluções: quando chamar a assistência?"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-de-emergencia-para-purificadores-de-agua-premium-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "manutenção preventiva"

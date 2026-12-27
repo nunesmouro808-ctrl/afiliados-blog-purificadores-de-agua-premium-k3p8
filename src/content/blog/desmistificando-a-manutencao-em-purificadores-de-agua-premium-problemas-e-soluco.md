@@ -2,7 +2,7 @@
 title: "Desmistificando a manutenção em Purificadores de Água Premium problemas e soluções para leigos"
 description: "Desmistificando a manutenção em Purificadores de Água Premium problemas e soluções para leigos"
 pubDate: "2026-12-27"
-heroImage: "/images/desmistificando-a-manutencao-em-purificadores-de-agua-premium-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/41078795/pexels-photo-41078795.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua premium"
   - "manutencão preventiva"

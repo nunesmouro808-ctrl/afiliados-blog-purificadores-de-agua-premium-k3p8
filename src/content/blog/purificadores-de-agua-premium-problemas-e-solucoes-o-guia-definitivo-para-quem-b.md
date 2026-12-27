@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium problemas e soluções: o guia definitivo para quem busca água pura sem dor de cabeça"
 description: "Purificadores de Água Premium problemas e soluções: o guia definitivo para quem busca água pura sem dor de cabeça"
 pubDate: "2026-12-27"
-heroImage: "/images/purificadores-de-agua-premium-problemas-e-solucoes-o-guia-definitivo-para-quem-b.jpg"
+heroImage: "https://images.pexels.com/photos/7669725/pexels-photo-7669725.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "filtragemágua"
