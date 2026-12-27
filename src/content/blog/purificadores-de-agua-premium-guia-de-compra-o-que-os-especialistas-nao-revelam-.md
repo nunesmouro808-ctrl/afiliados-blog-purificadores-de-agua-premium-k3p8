@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium guia de compra: O que os especialistas não revelam sobre pureza"
 description: "Descubra os segredos por trás da escolha do melhor purificador de água premium. Saiba o que realmente importa para sua saúde e economia."
 pubDate: "2026-12-27"
-heroImage: "/images/purificadores-de-agua-premium-guia-de-compra-o-que-os-especialistas-nao-revelam-.jpg"
+heroImage: "https://images.pexels.com/photos/5069437/pexels-photo-5069437.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua premium"
   - "comparativo purificadores de agua"

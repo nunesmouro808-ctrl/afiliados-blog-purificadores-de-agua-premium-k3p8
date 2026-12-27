@@ -2,7 +2,7 @@
 title: "Descubra como escolher o melhor Purificadores de Água Premium guia de compra para sua cozinha"
 description: "Descubra como escolher o purificador de água perfeito para sua cozinha. Saiba quais são os principais critérios e as melhores opções do mercado."
 pubDate: "2026-12-27"
-heroImage: "/images/descubra-como-escolher-o-melhor-purificadores-de-agua-premium-guia-de-compra-par.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "cozinha-saudavel"
