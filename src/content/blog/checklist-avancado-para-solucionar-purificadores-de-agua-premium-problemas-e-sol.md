@@ -2,7 +2,7 @@
 title: "Checklist avançado para solucionar Purificadores de Água Premium problemas e soluções"
 description: "Checklist avançado para solucionar Purificadores de Água Premium problemas e soluções"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-avancado-para-solucionar-purificadores-de-agua-premium-problemas-e-sol.jpg"
+heroImage: "https://images.pexels.com/photos/35290678/pexels-photo-35290678.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "manutenção-purificador-dagua"

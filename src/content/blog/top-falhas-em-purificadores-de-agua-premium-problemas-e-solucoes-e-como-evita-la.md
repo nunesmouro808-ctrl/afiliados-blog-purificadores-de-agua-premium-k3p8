@@ -2,7 +2,7 @@
 title: "Top falhas em Purificadores de Água Premium problemas e soluções e como evitá-las"
 description: "Top falhas em Purificadores de Água Premium problemas e soluções e como evitá-las"
 pubDate: "2026-12-27"
-heroImage: "/images/top-falhas-em-purificadores-de-agua-premium-problemas-e-solucoes-e-como-evita-la.jpg"
+heroImage: "https://images.pexels.com/photos/4756926/pexels-photo-4756926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água premium"
   - "problemas comuns em purificadores"

@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium dúvidas frequentes: O guia definitivo para quem busca alta performance em casa"
 description: "Purificadores de Água Premium dúvidas frequentes: O guia definitivo para quem busca alta performance em casa"
 pubDate: "2026-12-27"
-heroImage: "/images/purificadores-de-agua-premium-duvidas-frequentes-o-guia-definitivo-para-quem-bus.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificador de Água"
   - "Alta Performance"

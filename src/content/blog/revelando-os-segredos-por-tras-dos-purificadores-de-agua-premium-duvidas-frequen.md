@@ -2,7 +2,7 @@
 title: "Revelando os segredos por trás dos Purificadores de Água Premium dúvidas frequentes mais buscadas na web"
 description: "Revelando os segredos por trás dos Purificadores de Água Premium dúvidas frequentes mais buscadas na web"
 pubDate: "2026-12-27"
-heroImage: "/images/revelando-os-segredos-por-tras-dos-purificadores-de-agua-premium-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/5412171/pexels-photo-5412171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "Brita"

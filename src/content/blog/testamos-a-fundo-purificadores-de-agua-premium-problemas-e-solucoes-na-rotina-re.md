@@ -2,7 +2,7 @@
 title: "Testamos a fundo: Purificadores de Água Premium problemas e soluções na rotina real"
 description: "Testamos a fundo: Purificadores de Água Premium problemas e soluções na rotina real"
 pubDate: "2026-12-27"
-heroImage: "/images/testamos-a-fundo-purificadores-de-agua-premium-problemas-e-solucoes-na-rotina-re.jpg"
+heroImage: "https://images.pexels.com/photos/36441154/pexels-photo-36441154.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "água filtrada"
   - "purificadores"

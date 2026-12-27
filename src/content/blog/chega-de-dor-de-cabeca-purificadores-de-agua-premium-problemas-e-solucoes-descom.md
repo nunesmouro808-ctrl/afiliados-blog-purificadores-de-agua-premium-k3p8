@@ -2,7 +2,7 @@
 title: "Chega de dor de cabeça: Purificadores de Água Premium problemas e soluções descomplicados"
 description: "Chega de dor de cabeça: Purificadores de Água Premium problemas e soluções descomplicados"
 pubDate: "2026-12-27"
-heroImage: "/images/chega-de-dor-de-cabeca-purificadores-de-agua-premium-problemas-e-solucoes-descom.jpg"
+heroImage: "https://images.pexels.com/photos/7172993/pexels-photo-7172993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "manutenção"

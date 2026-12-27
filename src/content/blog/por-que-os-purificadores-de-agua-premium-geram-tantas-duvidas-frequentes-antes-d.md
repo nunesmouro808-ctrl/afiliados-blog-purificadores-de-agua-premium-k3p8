@@ -2,7 +2,7 @@
 title: "Por que os Purificadores de Água Premium geram tantas dúvidas frequentes antes da compra?"
 description: "Por que os Purificadores de Água Premium geram tantas dúvidas frequentes antes da compra?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-os-purificadores-de-agua-premium-geram-tantas-duvidas-frequentes-antes-d.jpg"
+heroImage: "https://images.pexels.com/photos/5428830/pexels-photo-5428830.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "água filtrada"

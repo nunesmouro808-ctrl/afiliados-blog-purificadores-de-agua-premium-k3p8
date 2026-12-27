@@ -2,7 +2,7 @@
 title: "Como resolver Purificadores de Água Premium problemas e soluções sem gastar uma fortuna"
 description: "Como resolver Purificadores de Água Premium problemas e soluções sem gastar uma fortuna"
 pubDate: "2026-12-27"
-heroImage: "/images/como-resolver-purificadores-de-agua-premium-problemas-e-solucoes-sem-gastar-uma-.jpg"
+heroImage: "https://images.pexels.com/photos/4316724/pexels-photo-4316724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua-premium"
   - "manutencao-caseira-purificador"

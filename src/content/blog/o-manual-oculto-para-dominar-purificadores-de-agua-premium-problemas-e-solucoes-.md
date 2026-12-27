@@ -2,7 +2,7 @@
 title: "O manual oculto para dominar Purificadores de Água Premium problemas e soluções sem esforço"
 description: "O manual oculto para dominar Purificadores de Água Premium problemas e soluções sem esforço"
 pubDate: "2026-12-27"
-heroImage: "/images/o-manual-oculto-para-dominar-purificadores-de-agua-premium-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/9433161/pexels-photo-9433161.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água premium"
   - "escolha do purificador ideal"

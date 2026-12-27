@@ -2,7 +2,7 @@
 title: "Antes de comprar, entenda tudo sobre Purificadores de Água Premium problemas e soluções"
 description: "Antes de comprar, entenda tudo sobre Purificadores de Água Premium problemas e soluções"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-de-comprar-entenda-tudo-sobre-purificadores-de-agua-premium-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/5616187/pexels-photo-5616187.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "qualidade-da-água"

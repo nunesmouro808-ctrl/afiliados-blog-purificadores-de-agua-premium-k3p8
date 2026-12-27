@@ -2,7 +2,7 @@
 title: "Tudo o que você ignorava sobre Purificadores de Água Premium problemas e soluções"
 description: "Tudo o que você ignorava sobre Purificadores de Água Premium problemas e soluções"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-o-que-voce-ignorava-sobre-purificadores-de-agua-premium-problemas-e-solucoe.jpg"
+heroImage: "https://images.pexels.com/photos/4756926/pexels-photo-4756926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água premium"
   - "qualidade da água no Brasil"

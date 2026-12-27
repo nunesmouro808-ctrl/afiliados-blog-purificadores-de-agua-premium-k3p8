@@ -2,7 +2,7 @@
 title: "Erros fatais ao lidar com Purificadores de Água Premium problemas e soluções no dia a dia"
 description: "Erros fatais ao lidar com Purificadores de Água Premium problemas e soluções no dia a dia"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-fatais-ao-lidar-com-purificadores-de-agua-premium-problemas-e-solucoes-no-.jpg"
+heroImage: "https://images.pexels.com/photos/8487212/pexels-photo-8487212.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "água potável"
   - "purificação de água"

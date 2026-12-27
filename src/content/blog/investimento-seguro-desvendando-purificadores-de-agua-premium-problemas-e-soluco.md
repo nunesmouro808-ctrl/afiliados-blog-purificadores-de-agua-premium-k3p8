@@ -2,7 +2,7 @@
 title: "Investimento seguro: desvendando Purificadores de Água Premium problemas e soluções"
 description: "Investimento seguro: desvendando Purificadores de Água Premium problemas e soluções"
 pubDate: "2026-12-27"
-heroImage: "/images/investimento-seguro-desvendando-purificadores-de-agua-premium-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/7735777/pexels-photo-7735777.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "investimento"
   - "seguro"

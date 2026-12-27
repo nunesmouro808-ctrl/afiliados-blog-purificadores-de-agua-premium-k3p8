@@ -2,7 +2,7 @@
 title: "Batalha de eficiência: Purificadores de Água Premium problemas e soluções sob nova ótica"
 description: "Batalha de eficiência: Purificadores de Água Premium problemas e soluções sob nova ótica"
 pubDate: "2026-12-27"
-heroImage: "/images/batalha-de-eficiencia-purificadores-de-agua-premium-problemas-e-solucoes-sob-nov.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água premium"
   - "eficiência energética"

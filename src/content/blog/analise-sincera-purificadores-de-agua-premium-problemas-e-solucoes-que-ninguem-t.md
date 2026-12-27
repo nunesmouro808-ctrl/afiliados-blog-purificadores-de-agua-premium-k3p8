@@ -2,7 +2,7 @@
 title: "Análise sincera: Purificadores de Água Premium problemas e soluções que ninguém te conta"
 description: "Análise sincera: Purificadores de Água Premium problemas e soluções que ninguém te conta"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-sincera-purificadores-de-agua-premium-problemas-e-solucoes-que-ninguem-t.jpg"
+heroImage: "https://images.pexels.com/photos/5699448/pexels-photo-5699448.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "água limpa"

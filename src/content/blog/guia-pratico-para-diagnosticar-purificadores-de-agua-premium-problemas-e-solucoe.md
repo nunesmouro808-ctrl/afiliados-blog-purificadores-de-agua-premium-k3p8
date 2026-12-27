@@ -2,7 +2,7 @@
 title: "Guia prático para diagnosticar Purificadores de Água Premium problemas e soluções em segundos"
 description: "Guia prático para diagnosticar Purificadores de Água Premium problemas e soluções em segundos"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-pratico-para-diagnosticar-purificadores-de-agua-premium-problemas-e-solucoe.jpg"
+heroImage: "https://images.pexels.com/photos/39010078/pexels-photo-39010078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "água limpa"

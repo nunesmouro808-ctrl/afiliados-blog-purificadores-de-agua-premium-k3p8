@@ -2,7 +2,7 @@
 title: "Qual o real impacto de Purificadores de Água Premium problemas e soluções na sua casa?"
 description: "Qual o real impacto de Purificadores de Água Premium problemas e soluções na sua casa?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-o-real-impacto-de-purificadores-de-agua-premium-problemas-e-solucoes-na-sua.jpg"
+heroImage: "https://images.pexels.com/photos/31544499/pexels-photo-31544499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "água potável"
