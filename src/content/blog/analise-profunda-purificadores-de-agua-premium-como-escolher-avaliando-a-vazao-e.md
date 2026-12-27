@@ -2,7 +2,7 @@
 title: "Análise profunda: Purificadores de Água Premium como escolher avaliando a vazão e eficiência bacteriológica"
 description: "Análise profunda: Purificadores de Água Premium como escolher avaliando a vazão e eficiência bacteriológica"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-profunda-purificadores-de-agua-premium-como-escolher-avaliando-a-vazao-e.jpg"
+heroImage: "https://images.pexels.com/photos/4031365/pexels-photo-4031365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água premium"
   - "eficiência bacteriológica"

@@ -2,7 +2,7 @@
 title: "Testamos o mercado: Purificadores de Água Premium como escolher o topo de linha ideal para você"
 description: "Descubra o purificador de água premium ideal para sua casa. Compare as melhores opções do mercado e aprenda a tomar uma decisão informada."
 pubDate: "2026-12-27"
-heroImage: "/images/testamos-o-mercado-purificadores-de-agua-premium-como-escolher-o-topo-de-linha-i.jpg"
+heroImage: "https://images.pexels.com/photos/31544499/pexels-photo-31544499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua-premium"
   - "comparativo-de-purificadores"

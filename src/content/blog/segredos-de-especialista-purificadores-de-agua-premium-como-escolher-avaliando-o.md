@@ -2,7 +2,7 @@
 title: "Segredos de especialista: Purificadores de Água Premium como escolher avaliando o custo-benefício oculto"
 description: "Segredos de especialista: Purificadores de Água Premium como escolher avaliando o custo-benefício oculto"
 pubDate: "2026-12-27"
-heroImage: "/images/segredos-de-especialista-purificadores-de-agua-premium-como-escolher-avaliando-o.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "custo-beneficio-oculto"

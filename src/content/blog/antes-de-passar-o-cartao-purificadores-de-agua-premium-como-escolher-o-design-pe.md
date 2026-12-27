@@ -2,7 +2,7 @@
 title: "Antes de passar o cartão: Purificadores de Água Premium como escolher o design perfeito para sua cozinha"
 description: "Antes de passar o cartão: Purificadores de Água Premium como escolher o design perfeito para sua cozinha"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-de-passar-o-cartao-purificadores-de-agua-premium-como-escolher-o-design-pe.jpg"
+heroImage: "https://images.pexels.com/photos/8082201/pexels-photo-8082201.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "cozinha"

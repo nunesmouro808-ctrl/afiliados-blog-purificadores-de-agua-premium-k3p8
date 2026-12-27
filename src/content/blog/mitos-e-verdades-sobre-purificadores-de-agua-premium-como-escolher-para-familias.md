@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Purificadores de Água Premium como escolher para famílias grandes"
 description: "Mitos e verdades sobre Purificadores de Água Premium como escolher para famílias grandes"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-purificadores-de-agua-premium-como-escolher-para-familias.jpg"
+heroImage: "https://images.pexels.com/photos/28333036/pexels-photo-28333036.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "purificadorpremium"

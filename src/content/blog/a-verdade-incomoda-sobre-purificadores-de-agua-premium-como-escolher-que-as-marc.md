@@ -2,7 +2,7 @@
 title: "A verdade incômoda sobre Purificadores de Água Premium como escolher que as marcas não contam"
 description: "A verdade incômoda sobre Purificadores de Água Premium como escolher que as marcas não contam"
 pubDate: "2026-12-27"
-heroImage: "/images/a-verdade-incomoda-sobre-purificadores-de-agua-premium-como-escolher-que-as-marc.jpg"
+heroImage: "https://images.pexels.com/photos/12884548/pexels-photo-12884548.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "águapura"

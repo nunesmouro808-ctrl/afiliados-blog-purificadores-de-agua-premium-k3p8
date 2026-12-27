@@ -2,7 +2,7 @@
 title: "Descubra os Purificadores de Água Premium comparativos que transformam a hidratação residencial"
 description: "Descubra os Purificadores de Água Premium comparativos que transformam a hidratação residencial"
 pubDate: "2026-12-27"
-heroImage: "/images/descubra-os-purificadores-de-agua-premium-comparativos-que-transformam-a-hidrata.jpg"
+heroImage: "https://images.pexels.com/photos/1540241/pexels-photo-1540241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "água potável"
   - "purificação de água"

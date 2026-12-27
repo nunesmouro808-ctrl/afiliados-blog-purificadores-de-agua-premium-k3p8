@@ -2,7 +2,7 @@
 title: "Fatores ignorados em Purificadores de Água Premium como escolher que impactam na qualidade da água"
 description: "Fatores ignorados em Purificadores de Água Premium como escolher que impactam na qualidade da água"
 pubDate: "2026-12-27"
-heroImage: "/images/fatores-ignorados-em-purificadores-de-agua-premium-como-escolher-que-impactam-na.jpg"
+heroImage: "https://images.pexels.com/photos/28333036/pexels-photo-28333036.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua"
   - "qualidade-da-água"

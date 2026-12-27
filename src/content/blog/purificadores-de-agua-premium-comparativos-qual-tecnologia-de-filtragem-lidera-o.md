@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium comparativos: qual tecnologia de filtragem lidera o mercado?"
 description: "Purificadores de Água Premium comparativos: qual tecnologia de filtragem lidera o mercado?"
 pubDate: "2026-12-27"
-heroImage: "/images/purificadores-de-agua-premium-comparativos-qual-tecnologia-de-filtragem-lidera-o.jpg"
+heroImage: "https://images.pexels.com/photos/12975468/pexels-photo-12975468.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "agua"

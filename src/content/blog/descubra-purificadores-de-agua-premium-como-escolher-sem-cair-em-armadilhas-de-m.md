@@ -2,7 +2,7 @@
 title: "Descubra Purificadores de Água Premium como escolher sem cair em armadilhas de marketing"
 description: "Descubra Purificadores de Água Premium como escolher sem cair em armadilhas de marketing"
 pubDate: "2026-12-27"
-heroImage: "/images/descubra-purificadores-de-agua-premium-como-escolher-sem-cair-em-armadilhas-de-m.jpg"
+heroImage: "https://images.pexels.com/photos/17130096/pexels-photo-17130096.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "saúde da água"

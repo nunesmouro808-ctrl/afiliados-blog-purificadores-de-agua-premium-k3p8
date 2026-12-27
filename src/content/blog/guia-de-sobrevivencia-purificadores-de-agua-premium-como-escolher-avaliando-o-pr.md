@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência: Purificadores de Água Premium como escolher avaliando o preço dos refis"
 description: "Guia de sobrevivência: Purificadores de Água Premium como escolher avaliando o preço dos refis"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-sobrevivencia-purificadores-de-agua-premium-como-escolher-avaliando-o-pr.jpg"
+heroImage: "https://images.pexels.com/photos/33305157/pexels-photo-33305157.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "refis-purificador"

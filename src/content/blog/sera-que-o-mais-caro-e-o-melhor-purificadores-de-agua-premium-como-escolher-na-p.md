@@ -2,7 +2,7 @@
 title: "Será que o mais caro é o melhor? Purificadores de Água Premium como escolher na prática"
 description: "Será que o mais caro é o melhor? Purificadores de Água Premium como escolher na prática"
 pubDate: "2026-12-27"
-heroImage: "/images/sera-que-o-mais-caro-e-o-melhor-purificadores-de-agua-premium-como-escolher-na-p.jpg"
+heroImage: "https://images.pexels.com/photos/39010078/pexels-photo-39010078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "filtração de água"

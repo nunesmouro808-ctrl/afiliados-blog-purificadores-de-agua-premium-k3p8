@@ -2,7 +2,7 @@
 title: "Qual a diferença real? Purificadores de Água Premium como escolher comparado aos modelos básicos"
 description: "Qual a diferença real? Purificadores de Água Premium como escolher comparado aos modelos básicos"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-a-diferenca-real-purificadores-de-agua-premium-como-escolher-comparado-aos-.jpg"
+heroImage: "https://images.pexels.com/photos/6857798/pexels-photo-6857798.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "modelo economico"

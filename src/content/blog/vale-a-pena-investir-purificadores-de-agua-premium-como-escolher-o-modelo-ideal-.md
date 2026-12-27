@@ -2,7 +2,7 @@
 title: "Vale a pena investir? Purificadores de Água Premium como escolher o modelo ideal para sua casa"
 description: "Vale a pena investir? Purificadores de Água Premium como escolher o modelo ideal para sua casa"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-investir-purificadores-de-agua-premium-como-escolher-o-modelo-ideal-.jpg"
+heroImage: "https://images.pexels.com/photos/4612343/pexels-photo-4612343.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "escolha-do-modelo-ideal"

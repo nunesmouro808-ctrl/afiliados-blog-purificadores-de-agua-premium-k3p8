@@ -2,7 +2,7 @@
 title: "Checklist infalível de Purificadores de Água Premium como escolher o aparelho com maior durabilidade"
 description: "Checklist infalível de Purificadores de Água Premium como escolher o aparelho com maior durabilidade"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-infalivel-de-purificadores-de-agua-premium-como-escolher-o-aparelho-co.jpg"
+heroImage: "https://images.pexels.com/photos/28333011/pexels-photo-28333011.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "filtro d'agua"

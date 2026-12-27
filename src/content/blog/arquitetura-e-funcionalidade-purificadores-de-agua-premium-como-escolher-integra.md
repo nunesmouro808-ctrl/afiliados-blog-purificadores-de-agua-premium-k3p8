@@ -2,7 +2,7 @@
 title: "Arquitetura e funcionalidade: Purificadores de Água Premium como escolher integrando ao seu ambiente"
 description: "Arquitetura e funcionalidade: Purificadores de Água Premium como escolher integrando ao seu ambiente"
 pubDate: "2026-12-27"
-heroImage: "/images/arquitetura-e-funcionalidade-purificadores-de-agua-premium-como-escolher-integra.jpg"
+heroImage: "https://images.pexels.com/photos/6264414/pexels-photo-6264414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água premium"
   - "integração arquitetônica"
