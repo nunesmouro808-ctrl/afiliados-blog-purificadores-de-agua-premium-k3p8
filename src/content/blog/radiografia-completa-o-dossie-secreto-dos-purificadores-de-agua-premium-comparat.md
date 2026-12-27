@@ -2,7 +2,7 @@
 title: "Radiografia completa: o dossiê secreto dos Purificadores de Água Premium comparativos mais cobiçados do Brasil"
 description: "Radiografia completa: o dossiê secreto dos Purificadores de Água Premium comparativos mais cobiçados do Brasil"
 pubDate: "2026-12-26"
-heroImage: "/images/radiografia-completa-o-dossie-secreto-dos-purificadores-de-agua-premium-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/719396/pexels-photo-719396.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "radiografia"
   - "completa"

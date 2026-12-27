@@ -2,7 +2,7 @@
 title: "Tudo o que o manual não conta sobre os Purificadores de Água Premium comparativos avaliados por especialistas"
 description: "Tudo o que o manual não conta sobre os Purificadores de Água Premium comparativos avaliados por especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-o-manual-nao-conta-sobre-os-purificadores-de-agua-premium-comparativo.jpg"
+heroImage: "https://images.pexels.com/photos/10341357/pexels-photo-10341357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "comparativo de produtos"

@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium comparativos: anatomia técnica dos modelos topo de linha que lideram o mercado atual"
 description: "Purificadores de Água Premium comparativos: anatomia técnica dos modelos topo de linha que lideram o mercado atual"
 pubDate: "2026-12-26"
-heroImage: "/images/purificadores-de-agua-premium-comparativos-anatomia-tecnica-dos-modelos-topo-de-.jpg"
+heroImage: "https://images.pexels.com/photos/7479979/pexels-photo-7479979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador agua premium"
   - "comparativo modelos purificadores agua"

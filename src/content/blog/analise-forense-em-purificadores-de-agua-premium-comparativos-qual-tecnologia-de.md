@@ -2,7 +2,7 @@
 title: "Análise forense em Purificadores de Água Premium comparativos: qual tecnologia de filtragem realmente entrega o prometido?"
 description: "Análise forense em Purificadores de Água Premium comparativos: qual tecnologia de filtragem realmente entrega o prometido?"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-forense-em-purificadores-de-agua-premium-comparativos-qual-tecnologia-de.jpg"
+heroImage: "https://images.pexels.com/photos/16998380/pexels-photo-16998380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "forense"

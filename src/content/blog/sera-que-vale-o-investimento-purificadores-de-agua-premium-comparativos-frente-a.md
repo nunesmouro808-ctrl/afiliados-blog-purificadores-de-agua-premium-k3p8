@@ -2,7 +2,7 @@
 title: "Será que vale o investimento? Purificadores de Água Premium comparativos frente a frente nos testes de laboratório mais rígidos"
 description: "Será que vale o investimento? Purificadores de Água Premium comparativos frente a frente nos testes de laboratório mais rígidos"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-o-investimento-purificadores-de-agua-premium-comparativos-frente-a.jpg"
+heroImage: "https://images.pexels.com/photos/7722652/pexels-photo-7722652.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "água filtrada"
   - "purificadores de água premium"

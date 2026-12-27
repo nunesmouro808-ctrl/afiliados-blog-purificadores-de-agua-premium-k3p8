@@ -2,7 +2,7 @@
 title: "Erros milionários que você evita ao analisar Purificadores de Água Premium comparativos antes de passar o cartão"
 description: "Erros milionários que você evita ao analisar Purificadores de Água Premium comparativos antes de passar o cartão"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-milionarios-que-voce-evita-ao-analisar-purificadores-de-agua-premium-compa.jpg"
+heroImage: "https://images.pexels.com/photos/7787202/pexels-photo-7787202.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua premium"
   - "comparativo de purificadores"

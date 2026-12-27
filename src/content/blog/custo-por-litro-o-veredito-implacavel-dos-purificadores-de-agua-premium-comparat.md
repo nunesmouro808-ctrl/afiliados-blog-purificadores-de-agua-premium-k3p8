@@ -2,7 +2,7 @@
 title: "Custo por litro: o veredito implacável dos Purificadores de Água Premium comparativos testados à exaustão"
 description: "Custo por litro: o veredito implacável dos Purificadores de Água Premium comparativos testados à exaustão"
 pubDate: "2026-12-26"
-heroImage: "/images/custo-por-litro-o-veredito-implacavel-dos-purificadores-de-agua-premium-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/8266747/pexels-photo-8266747.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "PurificadoresDeAguaPremium"
   - "CustoPorLitro"

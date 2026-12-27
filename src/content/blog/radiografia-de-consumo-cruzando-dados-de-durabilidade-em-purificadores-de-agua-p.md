@@ -2,7 +2,7 @@
 title: "Radiografia de consumo: cruzando dados de durabilidade em Purificadores de Água Premium comparativos"
 description: "Radiografia de consumo: cruzando dados de durabilidade em Purificadores de Água Premium comparativos"
 pubDate: "2026-12-27"
-heroImage: "/images/radiografia-de-consumo-cruzando-dados-de-durabilidade-em-purificadores-de-agua-p.jpg"
+heroImage: "https://images.pexels.com/photos/7298559/pexels-photo-7298559.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificadores de água"
   - "durabilidade"

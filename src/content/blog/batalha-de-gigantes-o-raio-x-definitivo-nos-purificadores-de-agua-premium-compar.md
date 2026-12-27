@@ -2,7 +2,7 @@
 title: "Batalha de gigantes: o raio-x definitivo nos Purificadores de Água Premium comparativos que dominam o segmento luxo"
 description: "Batalha de gigantes: o raio-x definitivo nos Purificadores de Água Premium comparativos que dominam o segmento luxo"
 pubDate: "2026-12-26"
-heroImage: "/images/batalha-de-gigantes-o-raio-x-definitivo-nos-purificadores-de-agua-premium-compar.jpg"
+heroImage: "https://images.pexels.com/photos/4107301/pexels-photo-4107301.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificadores de Água"
   - "Aquaphor Luxury Series 1024598"

@@ -2,7 +2,7 @@
 title: "Guia definitivo de Purificadores de Água Premium comparativos para quem busca pureza absoluta e design na cozinha"
 description: "Guia definitivo de Purificadores de Água Premium comparativos para quem busca pureza absoluta e design na cozinha"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-purificadores-de-agua-premium-comparativos-para-quem-busca-pu.jpg"
+heroImage: "https://images.pexels.com/photos/593099/pexels-photo-593099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "design-na-cozinha-moderna"

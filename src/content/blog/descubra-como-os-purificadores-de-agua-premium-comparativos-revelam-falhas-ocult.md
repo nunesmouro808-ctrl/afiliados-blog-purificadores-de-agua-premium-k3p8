@@ -2,7 +2,7 @@
 title: "Descubra como os Purificadores de Água Premium comparativos revelam falhas ocultas em marcas tradicionais de eletrodomésticos"
 description: "Descubra como os Purificadores de Água Premium comparativos revelam falhas ocultas em marcas tradicionais de eletrodomésticos"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-como-os-purificadores-de-agua-premium-comparativos-revelam-falhas-ocult.jpg"
+heroImage: "https://images.pexels.com/photos/8091603/pexels-photo-8091603.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificadores"
   - "Água potável"

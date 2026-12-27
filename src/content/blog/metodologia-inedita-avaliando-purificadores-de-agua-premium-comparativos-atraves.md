@@ -2,7 +2,7 @@
 title: "Metodologia inédita: avaliando Purificadores de Água Premium comparativos através de lentes de engenharia de materiais"
 description: "Metodologia inédita: avaliando Purificadores de Água Premium comparativos através de lentes de engenharia de materiais"
 pubDate: "2026-12-26"
-heroImage: "/images/metodologia-inedita-avaliando-purificadores-de-agua-premium-comparativos-atraves.jpg"
+heroImage: "https://images.pexels.com/photos/17882783/pexels-photo-17882783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "engenharia-de-materiais"

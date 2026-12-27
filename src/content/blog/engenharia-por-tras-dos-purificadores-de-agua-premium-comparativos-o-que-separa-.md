@@ -2,7 +2,7 @@
 title: "Engenharia por trás dos Purificadores de Água Premium comparativos: o que separa um aparelho comum de uma obra-prima?"
 description: "Engenharia por trás dos Purificadores de Água Premium comparativos: o que separa um aparelho comum de uma obra-prima?"
 pubDate: "2026-12-26"
-heroImage: "/images/engenharia-por-tras-dos-purificadores-de-agua-premium-comparativos-o-que-separa-.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água premium"
   - "tecnologia de filtragem"

@@ -2,7 +2,7 @@
 title: "Investigando a fundo os Purificadores de Água Premium comparativos: vale a pena pagar o dobro por funções inteligentes?"
 description: "Investigando a fundo os Purificadores de Água Premium comparativos: vale a pena pagar o dobro por funções inteligentes?"
 pubDate: "2026-12-26"
-heroImage: "/images/investigando-a-fundo-os-purificadores-de-agua-premium-comparativos-vale-a-pena-p.jpg"
+heroImage: "https://images.pexels.com/photos/5418569/pexels-photo-5418569.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "comparativo-economica-premium"

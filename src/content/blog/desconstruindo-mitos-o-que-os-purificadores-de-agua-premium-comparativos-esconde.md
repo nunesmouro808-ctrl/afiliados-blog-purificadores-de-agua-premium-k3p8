@@ -2,7 +2,7 @@
 title: "Desconstruindo mitos: o que os Purificadores de Água Premium comparativos escondem sobre a pureza real do H2O?"
 description: "Desconstruindo mitos: o que os Purificadores de Água Premium comparativos escondem sobre a pureza real do H2O?"
 pubDate: "2026-12-26"
-heroImage: "/images/desconstruindo-mitos-o-que-os-purificadores-de-agua-premium-comparativos-esconde.jpg"
+heroImage: "https://images.pexels.com/photos/593099/pexels-photo-593099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "comparativos-purificadores-água"

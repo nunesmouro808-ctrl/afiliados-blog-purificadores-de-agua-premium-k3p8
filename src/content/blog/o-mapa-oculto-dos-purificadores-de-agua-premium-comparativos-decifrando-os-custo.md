@@ -2,7 +2,7 @@
 title: "O mapa oculto dos Purificadores de Água Premium comparativos: decifrando os custos de manutenção a longo prazo"
 description: "O mapa oculto dos Purificadores de Água Premium comparativos: decifrando os custos de manutenção a longo prazo"
 pubDate: "2026-12-26"
-heroImage: "/images/o-mapa-oculto-dos-purificadores-de-agua-premium-comparativos-decifrando-os-custo.jpg"
+heroImage: "https://images.pexels.com/photos/35425762/pexels-photo-35425762.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "custos-longo-prazo"

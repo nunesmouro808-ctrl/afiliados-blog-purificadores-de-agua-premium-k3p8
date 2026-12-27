@@ -2,7 +2,7 @@
 title: "Desvendando o algoritmo da pureza nos Purificadores de Água Premium comparativos que prometem revolucionar sua casa"
 description: "Desvendando o algoritmo da pureza nos Purificadores de Água Premium comparativos que prometem revolucionar sua casa"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-o-algoritmo-da-pureza-nos-purificadores-de-agua-premium-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/7653312/pexels-photo-7653312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "comparativo-purificadores-água-brasil"
