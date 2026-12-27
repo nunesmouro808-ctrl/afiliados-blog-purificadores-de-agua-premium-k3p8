@@ -2,7 +2,7 @@
 title: "Por dentro dos Purificadores de Água Premium comparativos: o que o marketing não mostra"
 description: "Por dentro dos Purificadores de Água Premium comparativos: o que o marketing não mostra"
 pubDate: "2026-12-27"
-heroImage: "/images/por-dentro-dos-purificadores-de-agua-premium-comparativos-o-que-o-marketing-nao-.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "comparativo-purificadores"

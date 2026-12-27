@@ -2,7 +2,7 @@
 title: "Estudo de caso: a evolução dos Purificadores de Água Premium comparativos na última década"
 description: "Estudo de caso: a evolução dos Purificadores de Água Premium comparativos na última década"
 pubDate: "2026-12-27"
-heroImage: "/images/estudo-de-caso-a-evolucao-dos-purificadores-de-agua-premium-comparativos-na-ulti.jpg"
+heroImage: "https://images.pexels.com/photos/7948004/pexels-photo-7948004.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores premium"
   - "saúde familiar"

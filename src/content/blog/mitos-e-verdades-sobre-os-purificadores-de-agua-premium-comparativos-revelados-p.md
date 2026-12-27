@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre os Purificadores de Água Premium comparativos revelados por especialistas"
 description: "Mitos e verdades sobre os Purificadores de Água Premium comparativos revelados por especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-os-purificadores-de-agua-premium-comparativos-revelados-p.jpg"
+heroImage: "https://images.pexels.com/photos/4612343/pexels-photo-4612343.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "filtro de agua"

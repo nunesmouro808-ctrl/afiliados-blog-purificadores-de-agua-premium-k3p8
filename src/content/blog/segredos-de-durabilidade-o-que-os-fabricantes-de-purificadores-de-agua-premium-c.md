@@ -2,7 +2,7 @@
 title: "Segredos de durabilidade: o que os fabricantes de Purificadores de Água Premium comparativos escondem"
 description: "Segredos de durabilidade: o que os fabricantes de Purificadores de Água Premium comparativos escondem"
 pubDate: "2026-12-27"
-heroImage: "/images/segredos-de-durabilidade-o-que-os-fabricantes-de-purificadores-de-agua-premium-c.jpg"
+heroImage: "https://images.pexels.com/photos/14167190/pexels-photo-14167190.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "durabilidade"

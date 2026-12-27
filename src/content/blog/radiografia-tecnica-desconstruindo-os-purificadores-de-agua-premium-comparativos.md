@@ -2,7 +2,7 @@
 title: "Radiografia técnica: desconstruindo os Purificadores de Água Premium comparativos do momento"
 description: "Radiografia técnica: desconstruindo os Purificadores de Água Premium comparativos do momento"
 pubDate: "2026-12-27"
-heroImage: "/images/radiografia-tecnica-desconstruindo-os-purificadores-de-agua-premium-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/4989192/pexels-photo-4989192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificadores de Água Premium"
   - "Brita Water ProMax"

@@ -2,7 +2,7 @@
 title: "Vale cada centavo? Avaliando os Purificadores de Água Premium comparativos topo de linha"
 description: "Vale cada centavo? Avaliando os Purificadores de Água Premium comparativos topo de linha"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-cada-centavo-avaliando-os-purificadores-de-agua-premium-comparativos-topo-d.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "top linha"

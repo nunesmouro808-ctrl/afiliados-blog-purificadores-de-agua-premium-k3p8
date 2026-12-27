@@ -2,7 +2,7 @@
 title: "Testados ao limite: os Purificadores de Água Premium comparativos resistem à água dura?"
 description: "Descubra os purificadores de água premium que resistem melhor à dureza da água. Conheça as vantagens e desvantagens de cada modelo em nosso comparativo detalhado."
 pubDate: "2026-12-27"
-heroImage: "/images/testados-ao-limite-os-purificadores-de-agua-premium-comparativos-resistem-a-agua.jpg"
+heroImage: "https://images.pexels.com/photos/13459130/pexels-photo-13459130.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "filtragem de agua"

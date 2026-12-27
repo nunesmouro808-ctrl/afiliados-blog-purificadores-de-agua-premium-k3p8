@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência para escolher entre os Purificadores de Água Premium comparativos"
 description: "Guia de sobrevivência para escolher entre os Purificadores de Água Premium comparativos"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-sobrevivencia-para-escolher-entre-os-purificadores-de-agua-premium-compa.jpg"
+heroImage: "https://images.pexels.com/photos/36926327/pexels-photo-36926327.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "comparativo-purificadores-agua"

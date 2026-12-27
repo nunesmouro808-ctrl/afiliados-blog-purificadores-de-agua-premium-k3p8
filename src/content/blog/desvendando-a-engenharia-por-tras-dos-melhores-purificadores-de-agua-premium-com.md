@@ -2,7 +2,7 @@
 title: "Desvendando a engenharia por trás dos melhores Purificadores de Água Premium comparativos"
 description: "Desvendando a engenharia por trás dos melhores Purificadores de Água Premium comparativos"
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-a-engenharia-por-tras-dos-melhores-purificadores-de-agua-premium-com.jpg"
+heroImage: "https://images.pexels.com/photos/34635982/pexels-photo-34635982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "filtragem de água"

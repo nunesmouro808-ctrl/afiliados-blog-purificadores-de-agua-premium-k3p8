@@ -2,7 +2,7 @@
 title: "Erros que você comete ao ignorar os Purificadores de Água Premium comparativos antes de comprar"
 description: "Erros que você comete ao ignorar os Purificadores de Água Premium comparativos antes de comprar"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-que-voce-comete-ao-ignorar-os-purificadores-de-agua-premium-comparativos-a.jpg"
+heroImage: "https://images.pexels.com/photos/6853448/pexels-photo-6853448.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "erros"
   - "voce"

@@ -2,7 +2,7 @@
 title: "Será que os Purificadores de Água Premium comparativos realmente entregam água mais pura?"
 description: "Será que os Purificadores de Água Premium comparativos realmente entregam água mais pura?"
 pubDate: "2026-12-27"
-heroImage: "/images/sera-que-os-purificadores-de-agua-premium-comparativos-realmente-entregam-agua-m.jpg"
+heroImage: "https://images.pexels.com/photos/1346155/pexels-photo-1346155.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua premium"
   - "comparativo de purificadores de agua"

@@ -2,7 +2,7 @@
 title: "Como os Purificadores de Água Premium comparativos mudam a rotina de quem busca alta performance"
 description: "Como os Purificadores de Água Premium comparativos mudam a rotina de quem busca alta performance"
 pubDate: "2026-12-27"
-heroImage: "/images/como-os-purificadores-de-agua-premium-comparativos-mudam-a-rotina-de-quem-busca-.jpg"
+heroImage: "https://images.pexels.com/photos/7302928/pexels-photo-7302928.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "alta performance"

@@ -2,7 +2,7 @@
 title: "O veredito implacável sobre os Purificadores de Água Premium comparativos mais desejados"
 description: "Saiba tudo sobre os melhores purificadores de água premium do mercado e tire suas dúvidas antes da compra."
 pubDate: "2026-12-27"
-heroImage: "/images/o-veredito-implacavel-sobre-os-purificadores-de-agua-premium-comparativos-mais-d.jpg"
+heroImage: "https://images.pexels.com/photos/593099/pexels-photo-593099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "filtro de água"

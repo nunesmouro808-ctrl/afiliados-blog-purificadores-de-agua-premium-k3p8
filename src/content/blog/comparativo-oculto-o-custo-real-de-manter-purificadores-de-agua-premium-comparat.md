@@ -2,7 +2,7 @@
 title: "Comparativo oculto: o custo real de manter Purificadores de Água Premium comparativos em casa"
 description: "Comparativo oculto: o custo real de manter Purificadores de Água Premium comparativos em casa"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-oculto-o-custo-real-de-manter-purificadores-de-agua-premium-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/6853448/pexels-photo-6853448.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua"
   - "custo-total"

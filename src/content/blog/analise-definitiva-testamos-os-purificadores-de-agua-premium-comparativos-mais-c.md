@@ -2,7 +2,7 @@
 title: "Análise definitiva: testamos os Purificadores de Água Premium comparativos mais caros do ano"
 description: "Análise definitiva: testamos os Purificadores de Água Premium comparativos mais caros do ano"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-definitiva-testamos-os-purificadores-de-agua-premium-comparativos-mais-c.jpg"
+heroImage: "https://images.pexels.com/photos/16100124/pexels-photo-16100124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "definitiva"

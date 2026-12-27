@@ -2,7 +2,7 @@
 title: "Qual o limite do luxo? Purificadores de Água Premium comparativos frente a frente"
 description: "Qual o limite do luxo? Purificadores de Água Premium comparativos frente a frente"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-o-limite-do-luxo-purificadores-de-agua-premium-comparativos-frente-a-frente.jpg"
+heroImage: "https://images.pexels.com/photos/4612342/pexels-photo-4612342.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua premium"
   - "comparativo de purificadores de agua"

@@ -2,7 +2,7 @@
 title: "Radiografia completa dos Purificadores de Água Premium comparativos que prometem zero impurezas"
 description: "Descubra os melhores purificadores de água premium do mercado que garantem uma água totalmente livre de impurezas. Compare modelos e escolha o ideal para a sua casa."
 pubDate: "2026-12-27"
-heroImage: "/images/radiografia-completa-dos-purificadores-de-agua-premium-comparativos-que-prometem.jpg"
+heroImage: "https://images.pexels.com/photos/32769363/pexels-photo-32769363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "filtragem de água"
