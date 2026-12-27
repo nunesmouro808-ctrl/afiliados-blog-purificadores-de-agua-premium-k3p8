@@ -2,7 +2,7 @@
 title: "Guia de compra: os melhores purificadores de agua premium para famílias exigentes"
 description: "Descubra os melhores purificadores de água premium para sua família. Saiba quais modelos oferecem a melhor qualidade e segurança para o seu lar."
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-compra-os-melhores-purificadores-de-agua-premium-para-familias-exigentes.jpg"
+heroImage: "https://images.pexels.com/photos/36162632/pexels-photo-36162632.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "compra"

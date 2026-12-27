@@ -2,7 +2,7 @@
 title: "Como os purificadores de agua premium maihue redefinem o conceito de pureza em 2024"
 description: "Como os purificadores de agua premium maihue redefinem o conceito de pureza em 2024"
 pubDate: "2026-12-27"
-heroImage: "/images/como-os-purificadores-de-agua-premium-maihue-redefinem-o-conceito-de-pureza-em-2.jpg"
+heroImage: "https://images.pexels.com/photos/8054437/pexels-photo-8054437.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador agua maquia maihue"
   - "tecnologia de filtragem avançada"

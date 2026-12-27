@@ -2,7 +2,7 @@
 title: "Erros comuns ao escolher purificadores de agua premium que todo iniciante comete"
 description: "Evite os erros comuns ao escolher purificadores de água premium e descubra como encontrar o modelo ideal para sua família."
 pubDate: "2026-12-27"
-heroImage: "/images/erros-comuns-ao-escolher-purificadores-de-agua-premium-que-todo-iniciante-comete.jpg"
+heroImage: "https://images.pexels.com/photos/6857798/pexels-photo-6857798.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "tecnologia de filtragem"

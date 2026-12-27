@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: purificadores de agua premium vs. modelos tradicionais de entrada"
 description: "Comparativo definitivo: purificadores de agua premium vs. modelos tradicionais de entrada"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-definitivo-purificadores-de-agua-premium-vs-modelos-tradicionais-de-.jpg"
+heroImage: "https://images.pexels.com/photos/6853448/pexels-photo-6853448.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "economiaágua"

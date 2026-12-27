@@ -2,7 +2,7 @@
 title: "Perguntas frequentes respondidas: tudo o que você precisa saber sobre purificadores de agua premium"
 description: "Perguntas frequentes respondidas: tudo o que você precisa saber sobre purificadores de agua premium"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-respondidas-tudo-o-que-voce-precisa-saber-sobre-purificador.jpg"
+heroImage: "https://images.pexels.com/photos/4612595/pexels-photo-4612595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "qualidade da água"

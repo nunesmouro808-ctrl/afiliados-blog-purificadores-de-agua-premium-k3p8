@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre a manutenção de purificadores de agua premium"
 description: "Mitos e verdades sobre a manutenção de purificadores de agua premium"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-a-manutencao-de-purificadores-de-agua-premium.jpg"
+heroImage: "https://images.pexels.com/photos/29504458/pexels-photo-29504458.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores agua"
   - "manutencao purificador"

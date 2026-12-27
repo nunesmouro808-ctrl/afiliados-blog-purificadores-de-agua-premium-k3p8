@@ -2,7 +2,7 @@
 title: "A evolução do design minimalista nos purificadores de agua premium mais desejados"
 description: "A evolução do design minimalista nos purificadores de agua premium mais desejados"
 pubDate: "2026-12-27"
-heroImage: "/images/a-evolucao-do-design-minimalista-nos-purificadores-de-agua-premium-mais-desejado.jpg"
+heroImage: "https://images.pexels.com/photos/31544499/pexels-photo-31544499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "minimalismo design"

@@ -2,7 +2,7 @@
 title: "Guia prático para instalar e configurar purificadores de agua premium sem complicação"
 description: "Descubra como instalar e configurar purificadores de água premium com facilidade, sem complicação."
 pubDate: "2026-12-27"
-heroImage: "/images/guia-pratico-para-instalar-e-configurar-purificadores-de-agua-premium-sem-compli.jpg"
+heroImage: "https://images.pexels.com/photos/6857798/pexels-photo-6857798.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "instalação fácil"

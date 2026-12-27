@@ -2,7 +2,7 @@
 title: "Batalha de eficiência: testando a vazão e filtragem de purificadores de agua premium"
 description: "Batalha de eficiência: testando a vazão e filtragem de purificadores de agua premium"
 pubDate: "2026-12-27"
-heroImage: "/images/batalha-de-eficiencia-testando-a-vazao-e-filtragem-de-purificadores-de-agua-prem.jpg"
+heroImage: "https://images.pexels.com/photos/36847822/pexels-photo-36847822.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "filtragem-dagua"

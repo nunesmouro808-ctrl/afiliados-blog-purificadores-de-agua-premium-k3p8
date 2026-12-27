@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium: Vale a pena o investimento para quem busca automação na cozinha?"
 description: "Purificadores de Água Premium: Vale a pena o investimento para quem busca automação na cozinha?"
 pubDate: "2026-12-27"
-heroImage: "/images/purificadores-de-agua-premium-vale-a-pena-o-investimento-para-quem-busca-automac.jpg"
+heroImage: "https://images.pexels.com/photos/3040/tea-box-package.jpg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "automação-na-cozinha"

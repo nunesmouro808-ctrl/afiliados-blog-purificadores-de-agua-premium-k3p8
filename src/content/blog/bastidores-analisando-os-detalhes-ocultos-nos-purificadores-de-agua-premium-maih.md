@@ -2,7 +2,7 @@
 title: "Bastidores: analisando os detalhes ocultos nos purificadores de agua premium maihue"
 description: "Bastidores: analisando os detalhes ocultos nos purificadores de agua premium maihue"
 pubDate: "2026-12-27"
-heroImage: "/images/bastidores-analisando-os-detalhes-ocultos-nos-purificadores-de-agua-premium-maih.jpg"
+heroImage: "https://images.pexels.com/photos/16510640/pexels-photo-16510640.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua maihue"
   - "qualidade da água"

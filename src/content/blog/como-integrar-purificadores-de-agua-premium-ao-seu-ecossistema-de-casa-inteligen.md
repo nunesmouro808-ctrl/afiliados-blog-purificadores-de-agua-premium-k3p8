@@ -2,7 +2,7 @@
 title: "Como integrar purificadores de agua premium ao seu ecossistema de casa inteligente"
 description: "Como integrar purificadores de agua premium ao seu ecossistema de casa inteligente"
 pubDate: "2026-12-27"
-heroImage: "/images/como-integrar-purificadores-de-agua-premium-ao-seu-ecossistema-de-casa-inteligen.jpg"
+heroImage: "https://images.pexels.com/photos/38542805/pexels-photo-38542805.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificadores"
   - "Casa Inteligente"

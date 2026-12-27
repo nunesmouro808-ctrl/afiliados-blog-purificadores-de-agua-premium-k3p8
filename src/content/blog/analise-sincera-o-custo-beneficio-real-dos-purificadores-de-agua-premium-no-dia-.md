@@ -2,7 +2,7 @@
 title: "Análise sincera: o custo-benefício real dos purificadores de agua premium no dia a dia"
 description: "Análise sincera: o custo-benefício real dos purificadores de agua premium no dia a dia"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-sincera-o-custo-beneficio-real-dos-purificadores-de-agua-premium-no-dia-.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "custo-beneficio-purificador-dagua"

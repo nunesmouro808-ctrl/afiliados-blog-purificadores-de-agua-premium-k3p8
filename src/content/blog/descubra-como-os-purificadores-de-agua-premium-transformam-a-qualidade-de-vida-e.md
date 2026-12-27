@@ -2,7 +2,7 @@
 title: "Descubra como os purificadores de agua premium transformam a qualidade de vida em casas inteligentes"
 description: "Descubra como os purificadores de agua premium transformam a qualidade de vida em casas inteligentes"
 pubDate: "2026-12-27"
-heroImage: "/images/descubra-como-os-purificadores-de-agua-premium-transformam-a-qualidade-de-vida-e.jpg"
+heroImage: "https://images.pexels.com/photos/33693530/pexels-photo-33693530.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "casa inteligente"

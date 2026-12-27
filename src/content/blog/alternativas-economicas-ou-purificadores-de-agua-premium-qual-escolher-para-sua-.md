@@ -2,7 +2,7 @@
 title: "Alternativas econômicas ou purificadores de agua premium: qual escolher para sua rotina?"
 description: "Alternativas econômicas ou purificadores de agua premium: qual escolher para sua rotina?"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-economicas-ou-purificadores-de-agua-premium-qual-escolher-para-sua-.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alternativas"
   - "economicas"

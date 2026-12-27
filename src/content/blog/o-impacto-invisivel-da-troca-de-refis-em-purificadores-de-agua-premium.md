@@ -2,7 +2,7 @@
 title: "O impacto invisível da troca de refis em purificadores de agua premium"
 description: "O impacto invisível da troca de refis em purificadores de agua premium"
 pubDate: "2026-12-27"
-heroImage: "/images/o-impacto-invisivel-da-troca-de-refis-em-purificadores-de-agua-premium.jpg"
+heroImage: "https://images.pexels.com/photos/31544499/pexels-photo-31544499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "manutencao-regular"

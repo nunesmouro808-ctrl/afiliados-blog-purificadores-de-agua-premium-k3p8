@@ -2,7 +2,7 @@
 title: "Checklist essencial para avaliar antes de comprar purificadores de agua premium"
 description: "Checklist essencial para avaliar antes de comprar purificadores de agua premium"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-essencial-para-avaliar-antes-de-comprar-purificadores-de-agua-premium.jpg"
+heroImage: "https://images.pexels.com/photos/36950612/pexels-photo-36950612.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "água"
   - "saúde"
