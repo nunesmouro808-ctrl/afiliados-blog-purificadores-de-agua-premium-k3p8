@@ -2,7 +2,7 @@
 title: "Desvendando as Purificadores de Água Premium dúvidas frequentes: temperatura, vazão e pureza explicadas"
 description: "Desvendando as Purificadores de Água Premium dúvidas frequentes: temperatura, vazão e pureza explicadas"
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-as-purificadores-de-agua-premium-duvidas-frequentes-temperatura-vaza.jpg"
+heroImage: "https://images.pexels.com/photos/593099/pexels-photo-593099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "temperatura controlada"

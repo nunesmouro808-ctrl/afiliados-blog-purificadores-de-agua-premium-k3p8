@@ -2,7 +2,7 @@
 title: "Purificadores de Água Premium dúvidas frequentes: o que ninguém te conta sobre a troca de refil"
 description: "Purificadores de Água Premium dúvidas frequentes: o que ninguém te conta sobre a troca de refil"
 pubDate: "2026-12-27"
-heroImage: "/images/purificadores-de-agua-premium-duvidas-frequentes-o-que-ninguem-te-conta-sobre-a-.jpg"
+heroImage: "https://images.pexels.com/photos/4612595/pexels-photo-4612595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "refil de purificador"

@@ -2,7 +2,7 @@
 title: "Perguntas incômodas e respostas diretas sobre Purificadores de Água Premium dúvidas frequentes para iniciantes"
 description: "Perguntas incômodas e respostas diretas sobre Purificadores de Água Premium dúvidas frequentes para iniciantes"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-incomodas-e-respostas-diretas-sobre-purificadores-de-agua-premium-duvi.jpg"
+heroImage: "https://images.pexels.com/photos/4084279/pexels-photo-4084279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "perguntas"
   - "incomodas"

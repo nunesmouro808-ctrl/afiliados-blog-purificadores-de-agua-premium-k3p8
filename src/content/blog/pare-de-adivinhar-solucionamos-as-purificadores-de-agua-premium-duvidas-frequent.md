@@ -2,7 +2,7 @@
 title: "Pare de adivinhar: solucionamos as Purificadores de Água Premium dúvidas frequentes que atrapalham sua decisão"
 description: "Pare de adivinhar: solucionamos as Purificadores de Água Premium dúvidas frequentes que atrapalham sua decisão"
 pubDate: "2026-12-27"
-heroImage: "/images/pare-de-adivinhar-solucionamos-as-purificadores-de-agua-premium-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/5428830/pexels-photo-5428830.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água premium"
   - "filtro de água"

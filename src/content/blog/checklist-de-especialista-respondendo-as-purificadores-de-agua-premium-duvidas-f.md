@@ -2,7 +2,7 @@
 title: "Checklist de especialista respondendo às Purificadores de Água Premium dúvidas frequentes de quem busca o topo de linha"
 description: "Checklist de especialista respondendo às Purificadores de Água Premium dúvidas frequentes de quem busca o topo de linha"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-de-especialista-respondendo-as-purificadores-de-agua-premium-duvidas-f.jpg"
+heroImage: "https://images.pexels.com/photos/29648637/pexels-photo-29648637.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador água"
   - "topo linha"

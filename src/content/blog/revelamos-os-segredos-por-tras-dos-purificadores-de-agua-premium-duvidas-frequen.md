@@ -2,7 +2,7 @@
 title: "Revelamos os segredos por trás dos Purificadores de Água Premium dúvidas frequentes mais buscados na internet"
 description: "Revelamos os segredos por trás dos Purificadores de Água Premium dúvidas frequentes mais buscados na internet"
 pubDate: "2026-12-27"
-heroImage: "/images/revelamos-os-segredos-por-tras-dos-purificadores-de-agua-premium-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "saúde"

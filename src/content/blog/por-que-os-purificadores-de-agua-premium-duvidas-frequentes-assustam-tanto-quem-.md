@@ -2,7 +2,7 @@
 title: "Por que os Purificadores de Água Premium dúvidas frequentes assustam tanto quem compra pela primeira vez?"
 description: "Por que os Purificadores de Água Premium dúvidas frequentes assustam tanto quem compra pela primeira vez?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-os-purificadores-de-agua-premium-duvidas-frequentes-assustam-tanto-quem-.jpg"
+heroImage: "https://images.pexels.com/photos/7641832/pexels-photo-7641832.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "agua"

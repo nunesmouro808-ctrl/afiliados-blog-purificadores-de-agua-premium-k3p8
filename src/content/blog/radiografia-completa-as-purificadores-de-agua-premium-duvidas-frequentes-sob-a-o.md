@@ -2,7 +2,7 @@
 title: "Radiografia completa: as Purificadores de Água Premium dúvidas frequentes sob a ótica de quem já testou tudo"
 description: "Radiografia completa: as Purificadores de Água Premium dúvidas frequentes sob a ótica de quem já testou tudo"
 pubDate: "2026-12-27"
-heroImage: "/images/radiografia-completa-as-purificadores-de-agua-premium-duvidas-frequentes-sob-a-o.jpg"
+heroImage: "https://images.pexels.com/photos/4226124/pexels-photo-4226124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua-premium"
   - "qualidade-da-água-em-casa"

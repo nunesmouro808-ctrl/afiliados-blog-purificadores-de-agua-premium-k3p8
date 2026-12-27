@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Purificadores de Água Premium dúvidas frequentes que afetam a qualidade da sua água"
 description: "Mitos e verdades sobre Purificadores de Água Premium dúvidas frequentes que afetam a qualidade da sua água"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-purificadores-de-agua-premium-duvidas-frequentes-que-afet.jpg"
+heroImage: "https://images.pexels.com/photos/7298544/pexels-photo-7298544.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água premium"
   - "filtragem de água"

@@ -2,7 +2,7 @@
 title: "Tudo o que você queria perguntar sobre Purificadores de Água Premium dúvidas frequentes mas não tinha onde achar"
 description: "Tudo o que você queria perguntar sobre Purificadores de Água Premium dúvidas frequentes mas não tinha onde achar"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-o-que-voce-queria-perguntar-sobre-purificadores-de-agua-premium-duvidas-fre.jpg"
+heroImage: "https://images.pexels.com/photos/10988368/pexels-photo-10988368.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-premium"
   - "saúde-e-bem-estar"

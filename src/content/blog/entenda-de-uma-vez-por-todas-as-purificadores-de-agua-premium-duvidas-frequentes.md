@@ -2,7 +2,7 @@
 title: "Entenda de uma vez por todas as Purificadores de Água Premium dúvidas frequentes sobre manutenção preventiva"
 description: "Entenda de uma vez por todas as Purificadores de Água Premium dúvidas frequentes sobre manutenção preventiva"
 pubDate: "2026-12-27"
-heroImage: "/images/entenda-de-uma-vez-por-todas-as-purificadores-de-agua-premium-duvidas-frequentes.jpg"
+heroImage: "https://images.pexels.com/photos/35290678/pexels-photo-35290678.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção preventiva"
   - "purificadores de água premium"

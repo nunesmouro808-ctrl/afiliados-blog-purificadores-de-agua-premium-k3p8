@@ -2,7 +2,7 @@
 title: "Guia definitivo sobre Purificadores de Água Premium dúvidas frequentes para acabar com a sua indecisão"
 description: "Guia definitivo sobre Purificadores de Água Premium dúvidas frequentes para acabar com a sua indecisão"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-sobre-purificadores-de-agua-premium-duvidas-frequentes-para-acab.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "filtração"

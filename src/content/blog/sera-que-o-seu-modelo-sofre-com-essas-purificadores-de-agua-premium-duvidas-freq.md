@@ -2,7 +2,7 @@
 title: "Será que o seu modelo sofre com essas Purificadores de Água Premium dúvidas frequentes comuns?"
 description: "Será que o seu modelo sofre com essas Purificadores de Água Premium dúvidas frequentes comuns?"
 pubDate: "2026-12-27"
-heroImage: "/images/sera-que-o-seu-modelo-sofre-com-essas-purificadores-de-agua-premium-duvidas-freq.jpg"
+heroImage: "https://images.pexels.com/photos/7504995/pexels-photo-7504995.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "saude-e-bem-estar"

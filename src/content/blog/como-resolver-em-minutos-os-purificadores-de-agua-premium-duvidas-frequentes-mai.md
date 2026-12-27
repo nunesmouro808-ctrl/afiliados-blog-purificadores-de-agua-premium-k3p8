@@ -2,7 +2,7 @@
 title: "Como resolver em minutos os Purificadores de Água Premium dúvidas frequentes mais irritantes do dia a dia"
 description: "Como resolver em minutos os Purificadores de Água Premium dúvidas frequentes mais irritantes do dia a dia"
 pubDate: "2026-12-27"
-heroImage: "/images/como-resolver-em-minutos-os-purificadores-de-agua-premium-duvidas-frequentes-mai.jpg"
+heroImage: "https://images.pexels.com/photos/15649334/pexels-photo-15649334.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadoresdeagua"
   - "waterpurifiers"

@@ -2,7 +2,7 @@
 title: "Vale a pena investir? Respondemos as Purificadores de Água Premium dúvidas frequentes antes do seu checkout"
 description: "Vale a pena investir? Respondemos as Purificadores de Água Premium dúvidas frequentes antes do seu checkout"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-investir-respondemos-as-purificadores-de-agua-premium-duvidas-freque.jpg"
+heroImage: "https://images.pexels.com/photos/7653312/pexels-photo-7653312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua-premium"
   - "comparativo-purificadores-água"

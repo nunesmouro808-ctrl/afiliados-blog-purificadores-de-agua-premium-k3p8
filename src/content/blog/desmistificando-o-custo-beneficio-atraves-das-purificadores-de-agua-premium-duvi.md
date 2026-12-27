@@ -2,7 +2,7 @@
 title: "Desmistificando o custo-benefício através das Purificadores de Água Premium dúvidas frequentes mais recorrentes"
 description: "Desmistificando o custo-benefício através das Purificadores de Água Premium dúvidas frequentes mais recorrentes"
 pubDate: "2026-12-27"
-heroImage: "/images/desmistificando-o-custo-beneficio-atraves-das-purificadores-de-agua-premium-duvi.jpg"
+heroImage: "https://images.pexels.com/photos/10988368/pexels-photo-10988368.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água premium"
   - "custo-benefício"

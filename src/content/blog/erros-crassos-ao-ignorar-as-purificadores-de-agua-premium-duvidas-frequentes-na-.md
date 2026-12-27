@@ -2,7 +2,7 @@
 title: "Erros crassos ao ignorar as Purificadores de Água Premium dúvidas frequentes na hora da instalação"
 description: "Erros crassos ao ignorar as Purificadores de Água Premium dúvidas frequentes na hora da instalação"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-crassos-ao-ignorar-as-purificadores-de-agua-premium-duvidas-frequentes-na-.jpg"
+heroImage: "https://images.pexels.com/photos/6147272/pexels-photo-6147272.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água premium"
   - "instalação correta"

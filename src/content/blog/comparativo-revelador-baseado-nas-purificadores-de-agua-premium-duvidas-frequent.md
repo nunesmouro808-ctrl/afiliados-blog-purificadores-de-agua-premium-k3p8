@@ -2,7 +2,7 @@
 title: "Comparativo revelador baseado nas Purificadores de Água Premium dúvidas frequentes que recebemos toda semana"
 description: "Descubra as diferenças cruciais entre os purificadores de água premium mais populares e faça uma escolha informada para a sua família."
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-revelador-baseado-nas-purificadores-de-agua-premium-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/4913769/pexels-photo-4913769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "revelador"
